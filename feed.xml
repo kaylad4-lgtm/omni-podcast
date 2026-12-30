@@ -17,6 +17,15 @@
       <itunes:email>kayla.dixon4@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>Omni Daily — Wednesday, December 30, 2026</title>
+      <description><![CDATA[Your daily briefing for Wednesday, December 30, 2026. Feed on everything.]]></description>
+      <enclosure url="https://kaylad4-lgtm.github.io/omni-podcast/episodes/2026-12-30.mp3" length="8366252" type="audio/mpeg"/>
+      <guid isPermaLink="false">omni-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 23:50:06 +0000</pubDate>
+      <itunes:duration>8:42</itunes:duration>
+      <itunes:summary>Your daily briefing for Wednesday, December 30, 2026. Feed on everything.</itunes:summary>
+    </item>
+<item>
       <title>Omni Daily — Tuesday, December 29, 2026</title>
       <description><![CDATA[Your daily briefing for Tuesday, December 29, 2026. Feed on everything.]]></description>
       <enclosure url="https://kaylad4-lgtm.github.io/omni-podcast/episodes/2026-12-29.mp3" length="5785772" type="audio/mpeg"/>
@@ -276,15 +285,6 @@
       <pubDate>Sun, 29 Nov 2026 22:02:21 +0000</pubDate>
       <itunes:duration>6:32</itunes:duration>
       <itunes:summary>Your daily briefing for Sunday, November 29, 2026. Feed on everything.</itunes:summary>
-    </item>
-<item>
-      <title>Omni Daily — Saturday, November 28, 2026</title>
-      <description><![CDATA[Your daily briefing for Saturday, November 28, 2026. Feed on everything.]]></description>
-      <enclosure url="https://kaylad4-lgtm.github.io/omni-podcast/episodes/2026-11-28.mp3" length="7122860" type="audio/mpeg"/>
-      <guid isPermaLink="false">omni-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 22:01:28 +0000</pubDate>
-      <itunes:duration>7:25</itunes:duration>
-      <itunes:summary>Your daily briefing for Saturday, November 28, 2026. Feed on everything.</itunes:summary>
     </item>
   </channel>
 </rss>
